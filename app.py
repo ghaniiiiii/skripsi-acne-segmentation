@@ -313,7 +313,8 @@ if uploaded:
     # ======================
 
     img_tensor_unet = preprocess_image(
-        face_crop_pil
+        face_crop_pil,
+        use_clahe=True
     )
 
 

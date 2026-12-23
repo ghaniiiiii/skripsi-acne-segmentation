@@ -2,9 +2,13 @@
 
 Aplikasi web berbasis AI yang menganalisis foto wajah, menandai lokasi dan jenis jerawat, lalu memperkirakan tingkat keparahannya.
 
+### [Coba aplikasinya di sini](https://deteksi-jerawat.streamlit.app)
+
+Tidak perlu instalasi. Jika aplikasi sedang tidur, klik tombol untuk membangunkannya dan tunggu sebentar.
+
 Proyek ini adalah skripsi saya, **Ghani Fauzan**, di Program Studi Informatika, Universitas Pembangunan Nasional "Veteran" Jawa Timur (2026).
 
-> **In English:** An AI web app that analyzes a face photo, locates and classifies acne lesions, and estimates acne severity. Built with PyTorch and Streamlit as my undergraduate thesis. The [full report](laporan/skripsi-ghani-fauzan-en.pdf) is in English.
+> **In English:** An AI web app that analyzes a face photo, locates and classifies acne lesions, and estimates acne severity. [Try the live demo](https://deteksi-jerawat.streamlit.app). Built with PyTorch and Streamlit as my undergraduate thesis. The [full report](laporan/skripsi-ghani-fauzan-en.pdf) is in English.
 
 ## Ringkasan
 
