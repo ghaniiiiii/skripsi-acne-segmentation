@@ -1,7 +1,9 @@
 from models.unetpp import UNetPlusPlus
 from models.pspnet import PSPNet
+import streamlit as st
 import torch
 
+@st.cache_resource
 def load_models():
 
     # PSPNET
